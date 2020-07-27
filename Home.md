@@ -38,13 +38,16 @@ Berikut langkah-langkahnya :
 
 9. Kemudian menerapkan template tersebut ke dalam project yang sedang buat, dengan mengimport komponen material ke dalam 
    modul _app.module.ts._
+
    ![image](https://user-images.githubusercontent.com/62320002/79690403-6b8e4000-8284-11ea-94ce-27202d2da8c9.png)
 
 10. Lalu jalankan web browser dan hasilnya adalah seperti gambar dibawah.
+
     ![image](https://user-images.githubusercontent.com/62320002/79690435-92e50d00-8284-11ea-9e57-0e0f1f759239.png)
 
 11. Setelah itu akan membuat komponen yang digunakan dengan material desain. Dan akan membuat 
     toolbar, tambahkan _css .spacer_ pada _app.component.css_.
+
     ![image](https://user-images.githubusercontent.com/62320002/79690441-9aa4b180-8284-11ea-9ac5-8a3a4ea7016c.png)
 
 12. Tambahkan button _“Tambah Alamat”_ pada _app.component.html_ didalam toolbar yang dibuat. 
@@ -53,6 +56,7 @@ Berikut langkah-langkahnya :
 13. Kemudian Membuat desain card pada _app.component.html_. Gambar pada _matListAvatar_ mengarah pada folder _src/assets_, 
     jika gambar tidak muncul tambahkan gambar terlebih dahulu pada folder _assets_ atau menambahkan “/” dibagian depan “… 
    _assets/avatar.png" alt="...">_.
+
     ![image](https://user-images.githubusercontent.com/62320002/79690453-a8f2cd80-8284-11ea-9ca0-9bb8d81d8490.png)
 
 14. Kemudian ketiklah perintah _ng generate component detail-alamat_ seperti pada gambar dibawah ini.
@@ -69,6 +73,7 @@ Berikut langkah-langkahnya :
     ![image](https://user-images.githubusercontent.com/62320002/79690492-e0617a00-8284-11ea-9632-d32fe4251117.png)
 
 17. Selanjutnya menambahkan komponen baru pada atribut _EntryComponents_. 
+
     ![image](https://user-images.githubusercontent.com/62320002/79691191-48fe2600-8288-11ea-83b2-40eec5534bd4.png)
 
 18. Setelah itu kita masuk ke dalam _tambah-alamat/tambah-alamat.component.html_ dan masukkan kode HTML yang ada, nantinya 
@@ -82,6 +87,7 @@ Berikut langkah-langkahnya :
     ![image](https://user-images.githubusercontent.com/62320002/79691203-56b3ab80-8288-11ea-934b-abc7fedf0d8d.png)
 
 20. Lalu ketiklah perintah _ng g c dialog-konfirmasi_ seperti dibawah ini.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691211-5ca98c80-8288-11ea-9d04-0f116a44c006.png)
 
 21. Lalu lanjutkan dengan menambahkan komponen _DetaiAlamatComponent_ pada _EntryComponents_ dalam file _app.module.ts_ 
@@ -94,13 +100,16 @@ Berikut langkah-langkahnya :
     ![image](https://user-images.githubusercontent.com/62320002/79691221-6a5f1200-8288-11ea-8d2b-a7d65e2f957b.png)
 
 23. Kemudian tambahkan kode HTML pada file _dialog-konfirmasi/dialog-konfirmasi.html_.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691226-721eb680-8288-11ea-81ef-45c842349bbd.png)
 
 24. Selanjutnya tambahkan _fungsi konfirmasi()_ pada _dialog-konfirmasi/dialog-konfirmasi.ts_ untuk memberikan nilai_ 
     true_ saat pengguna menekan tombol _Yes, Delete!_. 
+
     ![image](https://user-images.githubusercontent.com/62320002/79691231-7945c480-8288-11ea-83a9-656542c78735.png)
 
 25. Seperti inilah hasilnya setelah melakukan sampai langkah ke sepuluh.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691237-806cd280-8288-11ea-956b-9fd81530d784.png)
     ![image](https://user-images.githubusercontent.com/62320002/79691351-2e787c80-8289-11ea-9007-4be2db2787ec.png)
 
@@ -116,11 +125,13 @@ Berikut langkah-langkahnya :
     ![image](https://user-images.githubusercontent.com/62320002/79691416-86af7e80-8289-11ea-9ac0-1b1289805256.png)
 
 28. Setelah itu buatlah fungsi _“export class ApiService”_ pada _api.service.ts_. 
+
     ![image](https://user-images.githubusercontent.com/62320002/79691420-8f07b980-8289-11ea-9a4c-bf20d330f4eb.png)
 
 29. Selanjutnya menambahkan kode pada _app.component.ts_ yang nantinya akan digunakan untuk memanggil data pada server 
     melalui komponen _app.component.ts_. Terdapat tiga bagian kode yang harus ditambahkan pada file _app.component.ts_ 
     yaitu _this.getData()_, _this.api_, _status()_. 
+
     ![image](https://user-images.githubusercontent.com/62320002/79691422-95963100-8289-11ea-94b7-22c59145a286.png)
 
 30. Ketiklah _localhost/rest-api/index.php/api/status_. Jika muncul _OK_ maka cara yang dilakukan diatas sudah benar.
@@ -149,10 +160,12 @@ Berikut langkah-langkahnya :
 
 36. Setelah itu klik _Kirim_ dan akan muncul tampilan seperti pada gambar dibawah ini yang menandakan data tersebut sudah 
     ditambahkan pada database tadi.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691596-cb87e500-828a-11ea-852c-d69d8a7e9adb.png)
 
 37. Selanjutnya adalah menampilkan data yang tersedia pada _API_ pada daftar alamat yang sudah dibuat sebelumnya pada 
     aplikasi _Angular_. Dan update-lah file _api.service.ts_. 
+
     ![image](https://user-images.githubusercontent.com/62320002/79691601-d17dc600-828a-11ea-9bad-92189ce963c4.png)
 
 38. Kemudian update file _app.component.ts_.
@@ -161,6 +174,7 @@ Berikut langkah-langkahnya :
 
 39. Lalu periksalah data yang telah ditambahkan tadi dengan cara _localhost/rest-api/index.php/api/data_. Jika sudah 
     muncul data sesuai yang kita masukkan tadi maka sudah benar.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691617-e6f2f000-828a-11ea-9758-2f6b0a5d2086.png)
 
 40. Lalu akan muncul tampilan seperti pada gambar dibawah ini, terdapat tambahan list alamat.
@@ -178,6 +192,7 @@ Berikut langkah-langkahnya :
 43. Selanjutnya akan menampilkan detail data yang tersimpan, dengan memodifikasi alamat _mat-menu_ pada 
    _app.component.html_. Sesuaiakan trigger pada tombol yang membuka dialog detail data pada file _app.component.html_. 
     Perintah _(click)="detailAlamat(item)"_.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691637-08ec7280-828b-11ea-867d-32ebdf53d86f.png)
 
 44. Buka file _app.component.ts_ dan sesuaikan code-nya. 
@@ -190,6 +205,7 @@ Berikut langkah-langkahnya :
     ![image](https://user-images.githubusercontent.com/62320002/79691653-1a357f00-828b-11ea-99ba-4ea486c53b87.png)
 
 46. Bukalah file _detail-alamat.component.html_ dan sesuaikan code-nya.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691660-215c8d00-828b-11ea-96ab-110403c98cef.png)
 
 47. Selanjutnya membuat sebuah system dimana data Ketika diedit maka akan berubah, lakukan modifikasi pada file tambah- 
@@ -199,6 +215,7 @@ Berikut langkah-langkahnya :
     ![image](https://user-images.githubusercontent.com/62320002/79691664-28839b00-828b-11ea-82bf-994503821c5d.png)
 
 48. Sesuaikan code pada _app.component.ts_ untuk fungsi menampilkan dialog formulir.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691675-30433f80-828b-11ea-8575-db01bee727f4.png)
 
 49. Sesuaikan file _tambah-alamat.component.ts_. Variabel data akan diisi oleh data detail alamat jika nilai variabel 
@@ -213,6 +230,7 @@ Berikut langkah-langkahnya :
     ![image](https://user-images.githubusercontent.com/62320002/79691684-3df8c500-828b-11ea-89e9-627c7fbd0ed4.png)
 
 51. Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter _id data_. 
+
     ![image](https://user-images.githubusercontent.com/62320002/79691696-451fd300-828b-11ea-8b6f-dc4d788d30a4.png)
 
 52. Setelah itu ketiklah _ng build –base-href ./_ dan tunggulah sampai muncul seperti pada tampilan dibawah ini.
@@ -221,6 +239,7 @@ Berikut langkah-langkahnya :
 
 53. Setelah itu periksalah folder _buku-alamat_ apakah ada tambahan folder yang bernama _dist_, jika ada maka perintah 
     yang diketik tadi sudah benar.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691711-5b2d9380-828b-11ea-9d75-5419bc73a417.png)
 
 54. Lalu file _dist_ tersebut pindahkanlah ke folder _xampp_ dan masukkan ke folder _htdocs_ seperti pada gambar dibawah 
