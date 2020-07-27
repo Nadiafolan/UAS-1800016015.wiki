@@ -1,15 +1,18 @@
-Pada kali ini akan menjelaskan cara mengerjakan tugas baru dengan menggunakan template pada Angular dengan nama buku-alamat.
+### Pada kali ini akan menjelaskan cara mengerjakan tugas baru dengan menggunakan template pada Angular dengan nama buku-alamat.
 Berikut langkah-langkahnya :
 
 1. Klik lah _Windows + R_ di keyboard, lalu ketiklah _cmd_ dan ketiklah _ng new buku-alamat_. Lalu ketiklah _Y_, dan 
    pilihlah _CSS_. Dan kemudian tunggulah sampai _Installing Packages_-nya selesai.
+
    ![image](https://user-images.githubusercontent.com/62320002/79690332-21a55a00-8284-11ea-8584-3edb3539a85b.png)
 
 2. Jika proses installnya sudah selesai maka akan muncul kalimat _Directory is already under version control. 
    Skipping initialization of git_.Seperti pada gambar dibawah ini.
+
    ![image](https://user-images.githubusercontent.com/62320002/79690345-2e29b280-8284-11ea-8308-4c7201f363cc.png)
 
 3. Lalu ketiklah perintah _ng serve_ dan tunggu hingga _Compiled Successfully_.
+
    ![image](https://user-images.githubusercontent.com/62320002/79690350-34b82a00-8284-11ea-874c-dbd14157e548.png)
 
 4. Lalu bukalah browser dan ketiklah _Localhost:4200_ dan akan muncul tampilan seperti pada di gambar ini.
@@ -229,42 +232,44 @@ Berikut langkah-langkahnya :
 
 56. Dan yang terakhir ketiklah _localhost/buku-alamat_ pada browser dan akan muncul tampilan seperti pada gambar dibawah 
     ini.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691738-713b5400-828b-11ea-86e0-6890d8fa8222.png)
 
-Kemudian selanjutnya kita akan membuat Form Login yang ketika berhasil Login maka akan terhubung ke Buku-Alamat.
-57. Pertama buatlah folder baru dengan nama buku-alamat didalam folder buku-alamat yang telah dikerjakan diatas. Berikut code pada buku-alamat component css.
+### Kemudian selanjutnya kita akan membuat Form Login yang ketika berhasil Login maka akan terhubung ke Buku-Alamat.
+57. Pertama buatlah folder baru dengan nama _buku-alamat_ didalam folder _buku-alamat_ yang telah dikerjakan diatas. Berikut code pada _buku-alamat 
+    component css._
     ![buku alamat component css](https://user-images.githubusercontent.com/62320002/88503710-b8f51880-cffc-11ea-9494-0177f3aa7876.PNG)
 
-58. Berikut code pada buku-alamat component html.
+58. Berikut code pada _buku-alamat component html_.
     ![buku alamat component html](https://user-images.githubusercontent.com/62320002/88503720-c0b4bd00-cffc-11ea-901f-5c3a145050fa.PNG)
 
-59. Berikut code pada buku-alamat component ts.
+59. Berikut code pada _buku-alamat component ts_.
     ![buku alamat component ts](https://user-images.githubusercontent.com/62320002/88503724-c3171700-cffc-11ea-9c43-b7b789a2fd50.PNG)
 
-60. Setelah itu buatlah folder baru lagi dengan nama login didalam folder buku-alamat yang diatas. Berikut code pada login component css.
+60. Setelah itu buatlah folder baru lagi dengan nama _login_ didalam folder _buku-alamat_ yang diatas. Berikut code pada _login component css_.
     ![login component css](https://user-images.githubusercontent.com/62320002/88503732-c7433480-cffc-11ea-9e80-7ca3a6a5c01c.PNG)
 
-61. Berikut code pada login component html.
+61. Berikut code pada _login component html_.
     ![login comonent html](https://user-images.githubusercontent.com/62320002/88503740-ca3e2500-cffc-11ea-98a6-62ea3895b2c5.PNG)
 
-62. Berikut code pada login component ts.
+62. Berikut code pada _login component ts_.
     ![login component ts](https://user-images.githubusercontent.com/62320002/88503742-cd391580-cffc-11ea-9354-585b3a7459e0.PNG)
 
-63. Berikut code pada app component html.
+63. Berikut code pada _app component html_.
     ![app component html](https://user-images.githubusercontent.com/62320002/88503759-dcb85e80-cffc-11ea-879e-f03848a88bca.PNG)
 
-64. Berikut code pada app module ts.
+64. Berikut code pada _app module ts_.
     ![app module ts](https://user-images.githubusercontent.com/62320002/88503763-e0e47c00-cffc-11ea-8e65-537ee0a881fd.PNG)
 
-65. Berikut code pada app routing ts.
+65. Berikut code pada _app routing ts_.
     ![app routing ts](https://user-images.githubusercontent.com/62320002/88503765-e4780300-cffc-11ea-994a-3887903f41bd.PNG)
 
 66. Jika sudah selesai maka akan muncul tampilan Login seperti pada gambar dibawah ini.
     ![tampilan login](https://user-images.githubusercontent.com/62320002/88503777-ed68d480-cffc-11ea-9596-ead58b2b943b.PNG)
 
-67. Pada bagian username isilah manager, lalu klik Log In.
+67. Pada bagian _username_ isilah _manager_, lalu klik _Log In_.
     ![username](https://user-images.githubusercontent.com/62320002/88503778-f063c500-cffc-11ea-8244-6228d3c13f7a.PNG)
 
-68. Hasil yang akan muncul ketika berhasil Login.
+68. Hasil yang akan muncul ketika berhasil _Login_.
     ![hasil login](https://user-images.githubusercontent.com/62320002/88503788-f48fe280-cffc-11ea-8d34-194f5e092743.PNG)
 
