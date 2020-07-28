@@ -292,3 +292,5 @@ Berikut langkah-langkahnya :
 68. Hasil yang akan muncul ketika berhasil _Login_.
     ![hasil login](https://user-images.githubusercontent.com/62320002/88503788-f48fe280-cffc-11ea-8d34-194f5e092743.PNG)
 
+69. Hasil yang akan muncul ketika memasukkan password yang salah.
+    ![psswd](https://user-images.githubusercontent.com/62320002/88615506-45b2db80-d0bc-11ea-8cb5-d144a815a6d5.PNG)
